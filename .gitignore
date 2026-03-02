@@ -1,0 +1,8 @@
+# Ignore environment files containing secrets
+.env
+**/.env
+secure-gmail/.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
