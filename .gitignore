@@ -1,8 +1,17 @@
-# Ignore environment files containing secrets
+# Ignore environment files containing secrets — never commit real .env files
 .env
 **/.env
-secure-gmail/.env
 
 # Python artifacts
 __pycache__/
+**/__pycache__/
 *.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
