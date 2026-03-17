@@ -1,0 +1,4 @@
+# Shared dependencies for all Composio+OpenClaw skills
+# Install once at the top level, or per-skill via their own requirements.txt
+composio>=0.7.0
+python-dotenv>=1.0.0
